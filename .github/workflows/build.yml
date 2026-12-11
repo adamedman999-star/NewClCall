@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Unpack project
-        run: unzip -q ClCall_fixed.zip -d src
+        run: unzip -q ClCall.zip -d src
 
       - uses: actions/setup-java@v4
         with:
